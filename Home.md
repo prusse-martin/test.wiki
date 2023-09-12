@@ -1,2 +1,2 @@
 Welcome to the test wiki!
-[AAAAAA](files/bar.xxx)
+[AAAAAA](foo/bar.xxx)
