@@ -1,3 +1,3 @@
 Welcome to the test wiki!
 
-<a class="raw-url" href="https://github.com/prusse-martin/test/raw/main/files/bar.xxx">Download FILE</a>
+<a href="https://raw.githubusercontent.com/prusse-martin/test/main/files/bar.xxx">Download FILE</a>
