@@ -1,2 +1,2 @@
 Welcome to the test wiki!
-[AAAAAA](foo/bar.xxx)
+[AAAAAA](https://github.com/prusse-martin/test/raw/main/files/bar.xxx)
