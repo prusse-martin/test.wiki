@@ -1,3 +1,3 @@
 Welcome to the test wiki!
 
-[XXXXXX](stuff/that)
+[XXXXXX](stuff/a.md)
